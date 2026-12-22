@@ -1,0 +1,4 @@
+pluginManagement { repositories { google { content { includeGroupByRegex 'com[.]android.*'; includeGroupByRegex 'androidx.*'; includeGroupByRegex 'com[.]google[.](android.*|testing.*|firebase.*|mlkit.*)' } }; mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositories { google { content { includeGroupByRegex 'com[.]android.*'; includeGroupByRegex 'androidx.*'; includeGroupByRegex 'com[.]google[.](android.*|testing.*|firebase.*|mlkit.*)' } }; mavenCentral() } }
+rootProject.name='MediaVault'
+include ':app'

@@ -1,0 +1,14 @@
+Personal MediaVault 1.5 • offline data snapshot
+HaGeZi DNS Blocklists, GPL-3.0. See GPL-3.txt.
+https://github.com/hagezi/dns-blocklists
+Multi LIGHT 2026.1222.1504.11 and TIF mini 2026.1222.1457.22
+https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt
+https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.mini.txt
+Modified for local lookup by removing AdBlock syntax and sorting hostnames.
+
+Romain MARCOUX, malicious-hash, MIT. See MIT.txt.
+https://github.com/romainmarcoux/malicious-hash
+https://raw.githubusercontent.com/romainmarcoux/malicious-hash/main/full-hash-sha256-aa.txt
+https://raw.githubusercontent.com/romainmarcoux/malicious-hash/main/full-hash-sha256-ab.txt
+Combined, lowercased, sorted, and deduplicated. Snapshot 2026-12-22.
+These community data sources are independent of MediaVault. Lists can contain false positives and omissions.

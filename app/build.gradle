@@ -1,0 +1,45 @@
+plugins {
+    id 'com.android.application' version '8.9.2'
+    id 'org.jetbrains.kotlin.android' version '2.1.20'
+    id 'org.jetbrains.kotlin.plugin.compose' version '2.1.20'
+    id 'org.jetbrains.kotlin.kapt' version '2.1.20'
+}
+android {
+    namespace 'app.mediavault'
+    compileSdk 35
+    defaultConfig {
+        minSdk 29
+        targetSdk 35
+        versionCode 8
+        versionName '1.7'
+    }
+    splits {
+        abi {
+            enable true
+            reset()
+            include 'arm64-v8a','armeabi-v7a','x86_64'
+            universalApk true
+        }
+    }
+    buildFeatures { compose true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = '17' }
+    packaging { jniLibs { useLegacyPackaging true; excludes += ['**/x86/**'] } }
+}
+dependencies {
+    implementation 'androidx.activity:activity-compose:1.10.1'
+    implementation 'androidx.compose.material3:material3:1.3.2'
+    implementation 'androidx.compose.material:material-icons-core:1.7.8'
+    implementation 'androidx.work:work-runtime-ktx:2.10.1'
+    implementation 'androidx.room:room-ktx:2.7.1'
+    kapt 'androidx.room:room-compiler:2.7.1'
+    implementation 'androidx.media3:media3-exoplayer:1.6.1'
+    implementation 'androidx.media3:media3-ui:1.6.1'
+    implementation 'io.github.junkfood02.youtubedl-android:library:0.18.1'
+    implementation 'io.github.junkfood02.youtubedl-android:ffmpeg:0.18.1'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    testImplementation 'junit:junit:4.13.2'
+}
