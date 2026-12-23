@@ -5,6 +5,16 @@ import org.junit.Test
 import java.io.File
 
 class BrowserChecks {
+    @Test fun landingShortcuts() {
+        assertEquals(4,BrowserStart.shortcuts.size)
+        for((_,url) in BrowserStart.shortcuts) assertEquals(url,BrowserStart.destination(url))
+        assertEquals("https://example.org/",BrowserStart.destination(" example.org "))
+        assertTrue(BrowserStart.destination("nature film")!!.contains("search.brave.com"))
+    }
+    @Test fun landingRejectsUnsafeDestinations() {
+        for(value in listOf("","  ","http://example.org","javascript:alert(1)","file:///etc","https://127.0.0.1","https://a.doubleclick.net"))
+            assertNull(BrowserStart.destination(value))
+    }
     @Test fun addresses() {
         assertEquals("https://example.org/clip",BrowserPolicy.address("example.org/clip"))
         assertTrue(BrowserPolicy.address("nature film").startsWith("https://search.brave.com/"))

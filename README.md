@@ -1,12 +1,12 @@
-# MediaVault 1.7
+# MediaVault 1.8
 
-[Download for ARM64](https://github.com/pastemedia/Free-Video-Downloader-/releases/download/v1.7/MediaVault-1.7-arm64-v8a.apk) · [Universal APK](https://github.com/pastemedia/Free-Video-Downloader-/releases/download/v1.7/MediaVault-1.7-universal.apk) · [Release notes and checksums](https://github.com/pastemedia/Free-Video-Downloader-/releases/tag/v1.7)
+[Download for ARM64](https://github.com/pastemedia/Free-Video-Downloader-/releases/download/v1.8/MediaVault-1.8-arm64-v8a.apk) · [Universal APK](https://github.com/pastemedia/Free-Video-Downloader-/releases/download/v1.8/MediaVault-1.8-universal.apk) · [Release notes and checksums](https://github.com/pastemedia/Free-Video-Downloader-/releases/tag/v1.8)
 
 MediaVault is an Android downloader and encrypted media library. Requires Android 10 or newer and enough free space for input, conversion and encryption. Allow at least twice the expected file size, plus space for the app and its native runtimes. Supported processors are arm64-v8a, armeabi-v7a and x86_64.
 
 ## Choosing a build
 
-Choose MediaVault-1.7-arm64-v8a.apk for an ARM64 Android system. Use MediaVault-1.7-universal.apk if unsure. Both APKs have the same app identity. Install only one. Android 10 is the minimum. Some FFmpeg libraries require 4 KiB page compatibility. Media conversion on 16 KiB page devices is unverified and may fail.
+Choose MediaVault-1.8-arm64-v8a.apk for an ARM64 Android system. Use MediaVault-1.8-universal.apk if unsure. Both APKs have the same app identity. Install only one. Android 10 is the minimum. Some FFmpeg libraries require 4 KiB page compatibility. Media conversion on 16 KiB page devices is unverified and may fail.
 
 ## Batch downloads and playlists
 
@@ -41,10 +41,12 @@ The bundled scanner compares the entire file against 145,377 known hashes and ch
 
 ## Browser and one-tap downloads
 
-1. Select **Browser** and enter an HTTPS address, a website name or a search term. Plain search terms go to Brave Search.
+1. Select **Browser**. The start screen displays a search field, quick links and bookmarks without starting Android WebView or making a request. Tap a shortcut or enter a site or search term and press **Go**. Plain search terms go to Brave Search.
 2. Start playback. The app lists supported direct media requests and HTML video/audio sources below the page. Select a detected item or **Page**. For social posts with separate streams, prefer **Page** to get the complete video and sound.
 3. Tap **Save to vault** to request the highest listed MP4 resolution up to 2160p, or the first available format if no MP4 is listed. Select **Formats** to send a link to Home, then **Analyze link** to choose quality or audio. Detection never starts a download on its own.
 4. Tap the star to save, open or remove encrypted bookmarks. Closing the Browser tab ends the in-app browser session. Download records and bookmarks remain until deleted.
+
+The house button next to the address field closes the current web session and returns to the start screen. If a page fails to open, tap **Retry** or **Browser start**. If WebView is unavailable, update Android System WebView and Chrome in Google Play and reopen MediaVault. For a public HTTPS media link, **Use in Home** lets you analyze the link without opening WebView. Avoid uninstalling MediaVault or clearing its data because this deletes your library.
 
 The built-in browser uses Android System WebView. Keep it updated. JavaScript is enabled for playback. The app disables cookies, DOM storage, pop-ups, local file access and location, blocks selected advertising and tracking domains, and requests HTTPS and Safe Browsing. It clears WebView history and cache on normal tab close. These settings can break login flows or playback. They do not guarantee anonymity or erase every system, network or website record. Use only trusted public sites. Brave Shields applies only in the optional external Brave browser.
 
@@ -69,7 +71,7 @@ Separate video and audio files download concurrently within one job. Download pe
 
 ## Security update
 
-Install MediaVault-1.7-universal.apk over the earlier personal APK. Do not uninstall to fix a signature mismatch. Uninstallation deletes private media and keys. This release retains the original vault format and signing identity.
+Install MediaVault-1.8-universal.apk over the earlier personal APK. Do not uninstall to fix a signature mismatch. Uninstallation deletes private media and keys. This release retains the original vault format and signing identity.
 
 - There is no app lock, idle timer or biometric prompt. Anyone with access to your unlocked phone can open, share, delete and export files. Use a device screen lock. Sharing, export and deletion still show confirmation dialogs.
 - The app hides its task from Recents, rejects obscured touches, requests overlay hiding on Android 12+, excludes vault data from Android backup and device transfer, and suppresses notification details on secure lock screens.
@@ -83,7 +85,7 @@ MediaVault checks the package and [Brave's published signing certificate](https:
 
 ## Install and use
 
-1. Compare the APK's SHA-256 digest with the supplied checksum. On Windows run `Get-FileHash .\MediaVault-1.7-universal.apk`. On Linux run `sha256sum MediaVault-1.7-universal.apk`.
+1. Compare the APK's SHA-256 digest with the supplied checksum. On Windows run `Get-FileHash .\MediaVault-1.8-universal.apk`. On Linux run `sha256sum MediaVault-1.8-universal.apk`.
 2. Open the APK on your phone. If Android asks, temporarily allow installation from the app opening this file. Keep Play Protect on and revoke that install permission afterwards.
 3. Open MediaVault. Home appears automatically once protection lists have loaded.
 4. Paste a public HTTPS URL or share plain text from another app to MediaVault. Tap **Analyze link**. Only save media you are authorized to download. Select MP4 video, M4A or MP3. Original means the file's existing resolution. Sizes are estimates of the input when known. Compatible audio retains its original bitrate. When the app must convert audio-only files, it targets 192 kbps.

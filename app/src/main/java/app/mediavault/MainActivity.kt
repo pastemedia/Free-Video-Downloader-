@@ -472,7 +472,7 @@ fun Settings(items:List<Item>) {
         Text("Privacy",fontWeight=FontWeight.Bold)
         Text("Anyone using your unlocked phone can access and export saved files. Screenshots are disabled. Completed files use AES-256-GCM encryption. Temporary downloads stay in private app storage during processing.")
         Text("Uninstalling or clearing app data permanently removes the vault. Export files you want to keep first.")
-        Text("MediaVault 1.7  ·  yt-dlp and FFmpeg",style=MaterialTheme.typography.bodySmall)
+        Text("MediaVault 1.8  ·  yt-dlp and FFmpeg",style=MaterialTheme.typography.bodySmall)
     }
 }
 
